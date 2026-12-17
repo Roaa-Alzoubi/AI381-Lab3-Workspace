@@ -6,3 +6,6 @@ resources:
   - deployment.yaml
   - service.yaml
   - hpa.yaml
+  - gatewayclass.yaml
+  - gateway.yaml
+  - httproute.yaml
