@@ -39,3 +39,31 @@ I would investigate the low F1 score for two-year contracts and evaluate the mod
 I would also make the training workflow record the exact Git commit consistently in MLflow and the deployed image, so that every production model can be traced back to its training code, dataset, and experiment.
 
 Overall, this lab taught me to treat model deployment as a controlled and traceable process, not simply as running an API.
+
+# Lab 5 Reflection
+
+## 1. Kubernetes Deployment
+
+I extended the churn prediction service deployment using Kubernetes manifests. I configured the Deployment, Service, health probes, resource settings, and Horizontal Pod Autoscaler (HPA). I verified that the API Pod was running and ready.
+
+## 2. GitOps with Argo CD
+
+I configured Argo CD to monitor the lab branch and synchronize the Kubernetes manifests from the GitHub repository. This helped me understand how GitOps keeps the deployed configuration aligned with the repository.
+
+## 3. Monitoring and Observability
+
+I integrated Prometheus metrics and Grafana dashboards to monitor request rate, p95 latency, HTTP error rate, and prediction probability distribution. I also configured alert rules and SLO rules for availability and latency.
+
+## 4. Load Testing and Scaling
+
+I used k6 to generate API traffic and evaluate service behavior under load. The recorded test completed 760 requests with 100% successful checks and a p95 latency of approximately 160.45 ms. I also observed HPA scaling during the load test.
+
+## 5. Data Drift and Cost Estimation
+
+I compared two churn datasets using Population Stability Index (PSI). The report showed low drift across the analyzed features. I also prepared a cost comparison between AKS and Azure Container Apps, including the possibility of scaling to zero.
+
+## 6. What I Would Improve Next
+
+I would improve the monitoring dashboard with additional historical analysis, test alert behavior under controlled failure conditions, and validate the deployment recovery process more extensively. I would also refine the cloud cost estimates using the actual deployment region and workload requirements.
+
+Overall, this lab helped me understand that production ML services require more than a working prediction API. They need reliable deployment, continuous monitoring, automated scaling, data quality checks, and operational cost awareness.

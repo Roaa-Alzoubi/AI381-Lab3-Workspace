@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Churn Data Drift Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; color: #222; }
+table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+th { background: #eee; }
+</style>
+</head>
+<body>
+<h1>Churn Data Drift Report</h1>
+<p>Reference dataset: data/churn_v1.csv (1200 rows)</p>
+<p>Current dataset: data/churn_v2.csv (1500 rows)</p>
+
+<h2>Feature Drift Results</h2>
+<p>PSI interpretation: below 0.10 = Low,
+0.10–0.20 = Moderate, above or equal to 0.20 = High.</p>
+
+<table>
+<tr><th>Feature</th><th>Type</th><th>PSI</th><th>Drift Level</th></tr>
+<tr><td>tenure_months</td><td>Numerical</td><td>0.0277</td><td>Low</td></tr><tr><td>monthly_charges</td><td>Numerical</td><td>0.0157</td><td>Low</td></tr><tr><td>support_calls</td><td>Numerical</td><td>0.0052</td><td>Low</td></tr><tr><td>contract</td><td>Categorical</td><td>0.0015</td><td>Low</td></tr><tr><td>internet_service</td><td>Categorical</td><td>0.0179</td><td>Low</td></tr>
+</table>
+
+<h2>Target Distribution</h2>
+<p>Reference churn rate: 24.92%</p>
+<p>Current churn rate: 22.00%</p>
+<p>Change: -2.92% percentage points</p>
+
+<h2>Summary</h2>
+<p>High-drift features: 0</p>
+<p>Moderate-drift features: 0</p>
+<p>Low-drift features: 5</p>
+
+<p><strong>Note:</strong> PSI measures distribution changes.
+It does not prove model performance degradation.
+The target distribution is monitored separately.</p>
+</body>
+</html>

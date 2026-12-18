@@ -1,0 +1,61 @@
+alertmanager:
+  enabled: false
+coreDns:
+  enabled: false
+crds:
+  enabled: false
+defaultRules:
+  create: false
+grafana:
+  enabled: false
+kubeApiServer:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeProxy:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeStateMetrics:
+  enabled: false
+kubelet:
+  enabled: false
+nodeExporter:
+  enabled: false
+prometheus:
+  enabled: true
+  prometheusSpec:
+    replicas: 1
+    resources:
+      limits:
+        cpu: 500m
+        memory: 600Mi
+      requests:
+        cpu: 100m
+        memory: 300Mi
+    retention: 6h
+    serviceMonitorNamespaceSelector:
+      matchLabels:
+        monitoring: enabled
+    serviceMonitorSelector:
+      matchLabels:
+        release: monitoring
+    storageSpec:
+      emptyDir:
+        medium: ""
+        sizeLimit: 1Gi
+prometheusOperator:
+  admissionWebhooks:
+    enabled: false
+  enabled: true
+  resources:
+    limits:
+      cpu: 300m
+      memory: 250Mi
+    requests:
+      cpu: 50m
+      memory: 100Mi
+  tls:
+    enabled: false
