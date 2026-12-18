@@ -1,0 +1,43 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: churn-api-slo
+  namespace: churn
+  labels:
+    release: monitoring
+spec:
+  groups:
+    - name: churn-api.slo
+      interval: 30s
+      rules:
+        - alert: ChurnAPIAvailabilitySLOBreach
+          expr: |
+            (
+              1 -
+              (
+                sum(rate(http_requests_total{namespace="churn",status=~"5.."}[5m]))
+                /
+                clamp_min(sum(rate(http_requests_total{namespace="churn"}[5m])), 0.001)
+              )
+            ) < 0.99
+          for: 5m
+          labels:
+            severity: critical
+          annotations:
+            summary: Churn API availability is below 99%
+            description: The observed successful-request ratio is below the 99% availability SLO.
+
+        - alert: ChurnAPILatencySLOBreach
+          expr: |
+            histogram_quantile(
+              0.95,
+              sum by (le) (
+                rate(http_request_duration_seconds_bucket{namespace="churn"}[5m])
+              )
+            ) >= 0.3
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: Churn API p95 latency exceeds 300ms
+            description: The 95th percentile request latency has reached or exceeded the 300ms SLO target.

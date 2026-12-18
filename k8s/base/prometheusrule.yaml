@@ -1,0 +1,48 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: churn-api-alerts
+  namespace: churn
+  labels:
+    release: monitoring
+spec:
+  groups:
+    - name: churn-api.rules
+      rules:
+        - alert: ChurnAPIDown
+          expr: up{namespace="churn",service="churn-api"} == 0
+          for: 1m
+          labels:
+            severity: critical
+          annotations:
+            summary: Churn API is down
+            description: Prometheus cannot scrape the Churn API.
+
+        - alert: ChurnAPIHighErrorRate
+          expr: |
+            (
+              sum(rate(http_requests_total{namespace="churn",status=~"5.."}[5m]))
+              /
+              clamp_min(sum(rate(http_requests_total{namespace="churn"}[5m])), 0.001)
+            ) > 0.05
+          for: 2m
+          labels:
+            severity: warning
+          annotations:
+            summary: Churn API HTTP 5xx error rate is high
+            description: More than 5% of requests are returning HTTP 5xx.
+
+        - alert: ChurnAPIHighLatency
+          expr: |
+            histogram_quantile(
+              0.95,
+              sum by (le) (
+                rate(http_request_duration_seconds_bucket{namespace="churn"}[5m])
+              )
+            ) > 0.5
+          for: 2m
+          labels:
+            severity: warning
+          annotations:
+            summary: Churn API latency is high
+            description: The 95th percentile request latency is above 500ms.
