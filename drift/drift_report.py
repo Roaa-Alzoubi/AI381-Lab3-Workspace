@@ -1,8 +1,8 @@
 import csv
 import html
 import math
-from pathlib import Path
 from collections import Counter
+from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
 REFERENCE = BASE / "data" / "churn_v1.csv"
