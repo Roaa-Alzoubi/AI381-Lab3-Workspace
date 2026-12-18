@@ -9,3 +9,5 @@ resources:
   - gatewayclass.yaml
   - gateway.yaml
   - httproute.yaml
+  - servicemonitor.yaml
+  - prometheusrule.yaml

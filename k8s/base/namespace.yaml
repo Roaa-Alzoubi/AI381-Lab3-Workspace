@@ -4,3 +4,4 @@ metadata:
   name: churn
   labels:
     app.kubernetes.io/part-of: ai381-lab5
+    monitoring: enabled
