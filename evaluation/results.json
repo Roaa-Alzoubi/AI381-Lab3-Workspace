@@ -1,0 +1,428 @@
+{
+  "total_questions": 20,
+  "exact_match_accuracy": 0.25,
+  "answer_coverage_accuracy": 0.8,
+  "average_llm_judge_score": 0.425,
+  "results": [
+    {
+      "question": "What is customer churn?",
+      "language": "en",
+      "expected": "Customer churn happens when a customer stops using a company's products or services.",
+      "actual": "Customer churn happens when a customer stops using a company's products or services.",
+      "exact_match": true,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 179,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 19,
+        "total_tokens": 198
+      }
+    },
+    {
+      "question": "Define customer churn.",
+      "language": "en",
+      "expected": "Customer churn happens when a customer stops using a company's products or services.",
+      "actual": "Customer churn happens when a customer stops using a company's products or services.",
+      "exact_match": true,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 178,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 18,
+        "total_tokens": 196
+      }
+    },
+    {
+      "question": "What is a month-to-month contract?",
+      "language": "en",
+      "expected": "Month-to-month contracts generally provide more flexibility but may be associated with higher churn risk than long-term contracts.",
+      "actual": "Month-to-month contracts generally provide more flexibility but may be associated with higher churn risk than long-term contracts.",
+      "exact_match": true,
+      "answer_coverage": true,
+      "judge_score": 1.0,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 201,
+        "prompt_tokens_details": {
+          "cached_tokens": 84
+        },
+        "completion_tokens": 37,
+        "total_tokens": 238
+      }
+    },
+    {
+      "question": "Which contracts may have higher churn risk?",
+      "language": "en",
+      "expected": "Month-to-month contracts may be associated with higher churn risk than long-term contracts.",
+      "actual": "Month-to-month contracts generally provide more flexibility but may be associated with higher churn risk than long-term contracts.",
+      "exact_match": false,
+      "answer_coverage": false,
+      "judge_score": 0.0,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 208,
+        "prompt_tokens_details": {
+          "cached_tokens": 82
+        },
+        "completion_tokens": 23,
+        "total_tokens": 231
+      }
+    },
+    {
+      "question": "What does customer tenure mean?",
+      "language": "en",
+      "expected": "Tenure is the number of months a customer has stayed with the company.",
+      "actual": "Tenure is the number of months a customer has stayed with the company. A shorter tenure can be associated with higher churn risk.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 203,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 30,
+        "total_tokens": 233
+      }
+    },
+    {
+      "question": "Why can shorter tenure be a risk factor?",
+      "language": "en",
+      "expected": "A shorter tenure can be associated with higher churn risk.",
+      "actual": "Tenure is the number of months a customer has stayed with the company. A shorter tenure can be associated with higher churn risk.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 22,
+        "total_tokens": 231
+      }
+    },
+    {
+      "question": "What are monthly charges?",
+      "language": "en",
+      "expected": "Monthly charges represent the amount a customer pays each month.",
+      "actual": "Monthly charges represent the amount a customer pays each month. High charges may affect customer satisfaction and retention.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 21,
+        "total_tokens": 219
+      }
+    },
+    {
+      "question": "How can high monthly charges affect customers?",
+      "language": "en",
+      "expected": "High charges may affect customer satisfaction and retention.",
+      "actual": "Monthly charges represent the amount a customer pays each month. High charges may affect customer satisfaction and retention.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 152,
+        "total_tokens": 350
+      }
+    },
+    {
+      "question": "What can frequent support calls indicate?",
+      "language": "en",
+      "expected": "Frequent support calls may indicate unresolved issues or dissatisfaction.",
+      "actual": "Frequent support calls may indicate unresolved issues or dissatisfaction. Companies should investigate recurring customer complaints.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 1.0,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 21,
+        "total_tokens": 216
+      }
+    },
+    {
+      "question": "What should companies do about recurring customer complaints?",
+      "language": "en",
+      "expected": "Companies should investigate recurring customer complaints.",
+      "actual": "Frequent support calls may indicate unresolved issues or dissatisfaction. Companies should investigate recurring customer complaints.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 197,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 38,
+        "total_tokens": 235
+      }
+    },
+    {
+      "question": "Which internet service types are mentioned?",
+      "language": "en",
+      "expected": "DSL and fiber.",
+      "actual": "Different internet service types, such as DSL and fiber, may be associated with different customer experiences.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 27,
+        "total_tokens": 225
+      }
+    },
+    {
+      "question": "Can different internet services affect customer experience?",
+      "language": "en",
+      "expected": "Different internet service types may be associated with different customer experiences.",
+      "actual": "Different internet service types, such as DSL and fiber, may be associated with different customer experiences.",
+      "exact_match": false,
+      "answer_coverage": false,
+      "judge_score": 0.0,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 197,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 30,
+        "total_tokens": 227
+      }
+    },
+    {
+      "question": "What is the relationship between contract length and churn risk?",
+      "language": "en",
+      "expected": "Month-to-month contracts may have higher churn risk than long-term contracts.",
+      "actual": "Month-to-month contracts generally provide more flexibility but may be associated with higher churn risk than long-term contracts.",
+      "exact_match": false,
+      "answer_coverage": false,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 211,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 57,
+        "total_tokens": 268
+      }
+    },
+    {
+      "question": "What does tenure measure?",
+      "language": "en",
+      "expected": "The number of months a customer has stayed with the company.",
+      "actual": "Tenure is the number of months a customer has stayed with the company. A shorter tenure can be associated with higher churn risk.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 202,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 50,
+        "total_tokens": 252
+      }
+    },
+    {
+      "question": "What may affect customer satisfaction and retention?",
+      "language": "en",
+      "expected": "High monthly charges may affect customer satisfaction and retention.",
+      "actual": "Monthly charges represent the amount a customer pays each month. High charges may affect customer satisfaction and retention.",
+      "exact_match": false,
+      "answer_coverage": false,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_en.md",
+        "churn_en.md"
+      ],
+      "usage": {
+        "prompt_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 15,
+        "total_tokens": 213
+      }
+    },
+    {
+      "question": "ما هو تسرّب العملاء؟",
+      "language": "ar",
+      "expected": "يحدث تسرّب العملاء عندما يتوقف العميل عن استخدام منتجات الشركة أو خدماتها.",
+      "actual": "يحدث تسرّب العملاء عندما يتوقف العميل عن استخدام منتجات الشركة أو خدماتها.",
+      "exact_match": true,
+      "answer_coverage": true,
+      "judge_score": 0.0,
+      "sources": [
+        "churn_ar.md",
+        "churn_ar.md"
+      ],
+      "usage": {
+        "prompt_tokens": 203,
+        "prompt_tokens_details": {
+          "cached_tokens": 79
+        },
+        "completion_tokens": 22,
+        "total_tokens": 225
+      }
+    },
+    {
+      "question": "ماذا تعني مدة اشتراك العميل؟",
+      "language": "ar",
+      "expected": "مدة الاشتراك هي عدد الأشهر التي قضاها العميل مع الشركة.",
+      "actual": "مدة الاشتراك هي عدد الأشهر التي قضاها العميل مع الشركة. وقد ترتبط مدة الاشتراك القصيرة بارتفاع مخاطر التسرّب.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.0,
+      "sources": [
+        "churn_ar.md",
+        "churn_ar.md"
+      ],
+      "usage": {
+        "prompt_tokens": 240,
+        "prompt_tokens_details": {
+          "cached_tokens": 82
+        },
+        "completion_tokens": 43,
+        "total_tokens": 283
+      }
+    },
+    {
+      "question": "كيف يمكن أن تؤثر مدة الاشتراك القصيرة على مخاطر التسرّب؟",
+      "language": "ar",
+      "expected": "قد ترتبط مدة الاشتراك القصيرة بارتفاع مخاطر التسرّب.",
+      "actual": "مدة الاشتراك هي عدد الأشهر التي قضاها العميل مع الشركة. وقد ترتبط مدة الاشتراك القصيرة بارتفاع مخاطر التسرّب.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_ar.md",
+        "churn_ar.md"
+      ],
+      "usage": {
+        "prompt_tokens": 261,
+        "prompt_tokens_details": {
+          "cached_tokens": 82
+        },
+        "completion_tokens": 76,
+        "total_tokens": 337
+      }
+    },
+    {
+      "question": "ماذا قد تشير كثرة اتصالات العميل بالدعم الفني؟",
+      "language": "ar",
+      "expected": "قد تشير كثرة اتصالات العميل بالدعم الفني إلى وجود مشكلات متكررة أو عدم رضا عن الخدمة.",
+      "actual": "قد تشير كثرة اتصالات العميل بالدعم الفني إلى وجود مشكلات متكررة أو عدم رضا عن الخدمة.",
+      "exact_match": true,
+      "answer_coverage": true,
+      "judge_score": 0.0,
+      "sources": [
+        "churn_ar.md",
+        "churn_ar.md"
+      ],
+      "usage": {
+        "prompt_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 83
+        },
+        "completion_tokens": 37,
+        "total_tokens": 286
+      }
+    },
+    {
+      "question": "ما أنواع خدمات الإنترنت المذكورة في قاعدة المعرفة؟",
+      "language": "ar",
+      "expected": "DSL والألياف الضوئية.",
+      "actual": "خدمة الإنترنت متنوعة تختلف تجربة العملاء باختلاف نوع خدمة الإنترنت، مثل DSL والألياف الضوئية.",
+      "exact_match": false,
+      "answer_coverage": true,
+      "judge_score": 0.5,
+      "sources": [
+        "churn_ar.md",
+        "churn_ar.md"
+      ],
+      "usage": {
+        "prompt_tokens": 208,
+        "prompt_tokens_details": {
+          "cached_tokens": 82
+        },
+        "completion_tokens": 33,
+        "total_tokens": 241
+      }
+    }
+  ]
+}

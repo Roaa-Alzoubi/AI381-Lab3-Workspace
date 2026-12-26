@@ -39,3 +39,51 @@ I would investigate the low F1 score for two-year contracts and evaluate the mod
 I would also make the training workflow record the exact Git commit consistently in MLflow and the deployed image, so that every production model can be traced back to its training code, dataset, and experiment.
 
 Overall, this lab taught me to treat model deployment as a controlled and traceable process, not simply as running an API.
+
+# Lab 6 Reflection: Serve an LLM, Build an Agent, Trace, Evaluate, Price It
+
+## 1. Local LLM serving
+
+I served the Qwen 2.5 0.5B model locally using Ollama. I used local execution as an instructor-approved alternative to Azure deployment.
+
+This helped me understand how a small language model can be served and tested on limited hardware. I also learned that model performance depends on available resources and concurrency.
+
+## 2. Building a RAG agent
+
+I built a bilingual customer churn agent using English and Arabic knowledge documents. The agent retrieves relevant information and can call the existing churn prediction API when customer data is provided.
+
+I learned how retrieval, language model generation, and an existing ML prediction service can work together in one workflow.
+
+## 3. Tracing and observability
+
+I used MLflow tracing to record agent execution, document retrieval, LLM requests, and prediction tool calls.
+
+I also recorded token usage where available. This helped me understand how tracing makes multi-step agent workflows easier to inspect and debug.
+
+## 4. Evaluation and limitations
+
+I created a golden evaluation set containing 20 questions in English and Arabic.
+
+The latest evaluation achieved 25% exact match and 80% answer coverage. The LLM-as-a-judge score was approximately 0.42, but I found that the judge was not always consistent, even for identical answers.
+
+This taught me that evaluation metrics must be interpreted carefully. A passing coverage threshold does not necessarily mean that every answer is semantically correct.
+
+## 5. Guardrails and responsible execution
+
+I implemented input validation to reject excessively long inputs, email addresses, phone numbers, and detected prompt-injection attempts in English and Arabic.
+
+I learned that guardrails should run before retrieval, prediction, and LLM execution to reduce unnecessary processing and improve safety.
+
+## 6. Cost and deployment trade-offs
+
+I used local Ollama inference instead of paid cloud model hosting. This avoided cloud inference and hosting charges for this experiment, although local electricity and hardware costs still apply.
+
+Azure deployment and cloud cost measurements were not performed because local execution was approved by the instructor.
+
+## 7. What I would improve next
+
+I would improve the retrieval quality, expand the bilingual evaluation dataset, and use a more reliable semantic evaluation method.
+
+I would also investigate the effect of concurrency on latency and explore more detailed monitoring of token usage and model performance.
+
+Overall, this lab helped me understand that operating an LLM agent involves more than generating responses. It also requires retrieval, integration with existing tools, tracing, evaluation, guardrails, benchmarking, and cost awareness.

@@ -18,3 +18,10 @@ infra/*.tfstate*
 infra/backend.hcl
 infra/terraform.tfvars
 infra/tfplan
+# Terraform local files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+mlflow-lab6.db

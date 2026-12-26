@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is customer churn?",
+    "expected": "Customer churn happens when a customer stops using a company's products or services.",
+    "language": "en"
+  },
+  {
+    "question": "Define customer churn.",
+    "expected": "Customer churn happens when a customer stops using a company's products or services.",
+    "language": "en"
+  },
+  {
+    "question": "What is a month-to-month contract?",
+    "expected": "Month-to-month contracts generally provide more flexibility but may be associated with higher churn risk than long-term contracts.",
+    "language": "en"
+  },
+  {
+    "question": "Which contracts may have higher churn risk?",
+    "expected": "Month-to-month contracts may be associated with higher churn risk than long-term contracts.",
+    "language": "en"
+  },
+  {
+    "question": "What does customer tenure mean?",
+    "expected": "Tenure is the number of months a customer has stayed with the company.",
+    "language": "en"
+  },
+  {
+    "question": "Why can shorter tenure be a risk factor?",
+    "expected": "A shorter tenure can be associated with higher churn risk.",
+    "language": "en"
+  },
+  {
+    "question": "What are monthly charges?",
+    "expected": "Monthly charges represent the amount a customer pays each month.",
+    "language": "en"
+  },
+  {
+    "question": "How can high monthly charges affect customers?",
+    "expected": "High charges may affect customer satisfaction and retention.",
+    "language": "en"
+  },
+  {
+    "question": "What can frequent support calls indicate?",
+    "expected": "Frequent support calls may indicate unresolved issues or dissatisfaction.",
+    "language": "en"
+  },
+  {
+    "question": "What should companies do about recurring customer complaints?",
+    "expected": "Companies should investigate recurring customer complaints.",
+    "language": "en"
+  },
+  {
+    "question": "Which internet service types are mentioned?",
+    "expected": "DSL and fiber.",
+    "language": "en"
+  },
+  {
+    "question": "Can different internet services affect customer experience?",
+    "expected": "Different internet service types may be associated with different customer experiences.",
+    "language": "en"
+  },
+  {
+    "question": "What is the relationship between contract length and churn risk?",
+    "expected": "Month-to-month contracts may have higher churn risk than long-term contracts.",
+    "language": "en"
+  },
+  {
+    "question": "What does tenure measure?",
+    "expected": "The number of months a customer has stayed with the company.",
+    "language": "en"
+  },
+  {
+    "question": "What may affect customer satisfaction and retention?",
+    "expected": "High monthly charges may affect customer satisfaction and retention.",
+    "language": "en"
+  },
+  {
+    "question": "ما هو تسرّب العملاء؟",
+    "expected": "يحدث تسرّب العملاء عندما يتوقف العميل عن استخدام منتجات الشركة أو خدماتها.",
+    "language": "ar"
+  },
+  {
+    "question": "ماذا تعني مدة اشتراك العميل؟",
+    "expected": "مدة الاشتراك هي عدد الأشهر التي قضاها العميل مع الشركة.",
+    "language": "ar"
+  },
+  {
+    "question": "كيف يمكن أن تؤثر مدة الاشتراك القصيرة على مخاطر التسرّب؟",
+    "expected": "قد ترتبط مدة الاشتراك القصيرة بارتفاع مخاطر التسرّب.",
+    "language": "ar"
+  },
+  {
+    "question": "ماذا قد تشير كثرة اتصالات العميل بالدعم الفني؟",
+    "expected": "قد تشير كثرة اتصالات العميل بالدعم الفني إلى وجود مشكلات متكررة أو عدم رضا عن الخدمة.",
+    "language": "ar"
+  },
+  {
+    "question": "ما أنواع خدمات الإنترنت المذكورة في قاعدة المعرفة؟",
+    "expected": "DSL والألياف الضوئية.",
+    "language": "ar"
+  }
+]
